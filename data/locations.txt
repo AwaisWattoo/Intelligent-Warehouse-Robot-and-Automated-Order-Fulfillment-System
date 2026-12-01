@@ -1,0 +1,5 @@
+L01 PACKING Packing_Station
+L02 RACK Aisle_A
+L03 RACK Aisle_B
+L04 RACK Aisle_C
+L05 CHARGING Charging_Bay
