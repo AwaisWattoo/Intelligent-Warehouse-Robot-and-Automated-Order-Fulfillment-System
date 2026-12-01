@@ -6,7 +6,8 @@ TALHA MEHMOOD ,                   MUHAMMAD AWAIS  ,                       IRTAZA
    <br>
 The Intelligent Warehouse Robot System is a C++ console application designed to manage warehouse locations, pathways, product inventory, customer orders, and a fleet of mobile robots. It combines data structures and algorithms to support stock handling, route planning, robot assignment, picking operations, battery charging, and recovery of selected changes.
 The program loads its initial information from text files and then provides a main menu through which the operator can access the system's major modules.
-3. Objectives:
+2. Objectives:
+   <br>
 Represent the warehouse as connected locations and pathways.
 Maintain products, rack locations, stock quantities, and order reservations.
 Register and manage different types of warehouse robots.
@@ -14,7 +15,8 @@ Generate picking plans and choose suitable robots for orders.
 Calculate routes while excluding blocked pathways.
 Monitor robot battery levels and manage charging queues.
 Provide controlled undo functionality for selected operations.
-4. Main System Modules:
+3. Main System Modules:
+   <br>
 Warehouse layout and pathways,
 Manages locations of type RACK, PACKING, and CHARGING. Operators can display locations, add locations and pathways, remove pathways, block or reopen pathways, search by ID, check connectivity using BFS, and request a shortest route using Dijkstra's algorithm.
 Product inventory and racks
@@ -31,7 +33,8 @@ Battery and charging
 Tracks charging stations and robot charging states. The charging module includes queue handling for robots waiting for charging and operations to start or complete charging.
 History and undo
 Uses a stack of undo records for selected changes, including stock quantity changes, pathway blocked status, and robot maintenance availability.
-5. Data Structures Used:
+4. Data Structures Used:
+   <br>
 Data structure / concept	Use in the project
 Graph with adjacency lists	Represents warehouse locations and two-way pathways. Each location has a linked list of outgoing edges.
 Linked lists	Used for graph nodes, edges, rack mappings, robot records, reservations, order-related records, stops, trips, and route paths.
